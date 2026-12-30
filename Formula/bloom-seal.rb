@@ -5,7 +5,6 @@ class BloomSeal < Formula
   desc "C++23 age v1 encryption engine with a POSIX CLI and stream library"
   homepage "https://github.com/Lbniese/bloom-seal"
   url "https://github.com/Lbniese/bloom-seal/releases/download/v0.1/bloom-seal-0.1.tar.gz"
-  version "0.1"
   sha256 "e89baace0920c130c4dedbcc53958e2fdb293ffa4b045f6545157a3223397a88"
   license :cannot_represent # Owner license decision pending; replace with chosen SPDX identifier before publishing.
 
