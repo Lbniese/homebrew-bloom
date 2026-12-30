@@ -5,7 +5,7 @@ class BloomSeal < Formula
   desc "C++23 age v1 encryption engine with a POSIX CLI and stream library"
   homepage "https://github.com/Lbniese/bloom-seal"
   url "https://github.com/Lbniese/bloom-seal/releases/download/v0.1/bloom-seal-0.1.tar.gz"
-  sha256 "dce6704c84d28d7a671580b6c379ffcd47d7c53520741471dca784e70af2ec36"
+  sha256 "707a3d2dfcbb0a3a657812b7406cedc2bfc00b5fb14f2b7aeaaa866035103d70"
   license "Apache-2.0"
 
   depends_on "cmake" => :build
